@@ -20,6 +20,3 @@ My doctoral research focuses on the addative manufacturing process (PBF-LB) of n
 ---
 
 Feel free to explore my repositories and reach out.
-
-- ⚡ Fun fact: ...
--->
